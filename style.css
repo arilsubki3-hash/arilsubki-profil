@@ -1,0 +1,358 @@
+*,
+html{
+    margin: 0;
+    padding: 0;
+}
+
+.container {}
+    
+.container-navbar {
+    background-color: slategray;
+    width: 100%;
+    height: 10vh;
+}
+
+.ul-navbar {
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;  
+}
+
+.li-navbar {
+    list-style-type: none;
+    padding: 20px;
+    margin: 5px;
+    color: white;
+    font-size: 30px;
+}
+
+.li-navbar:hover {
+    background-color: slateblue;
+    transition: .2s ease-in-out
+    transition-delay: .3s;
+    border-radius: 8px;
+}
+
+.a-navbar {
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.container-content {
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.a-content{
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-size: 30px;
+    width: 720px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 80px;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+}
+
+.img-content {
+    width: 30%;
+    height: 70%;
+}
+
+.container-footer {
+    height: 10vh;
+    background-color: slategray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.h1-footer {
+    font-size: 50fx;
+    color: white;
+}
+
+/* Reset dasar & variabel warna */
+:root {
+    --bg-utama: #f4f6f9;
+    --bg-kartu: #ffffff;
+    --teks-utama: #1f2937;
+    --teks-sekunder: #4b5563;
+    --aksen: #2563eb;
+    --aksen-hover: #1d4ed8;
+    --garis: #e5e7eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--bg-utama);
+    color: var(--teks-utama);
+    line-height: 1.6;
+}
+
+/* Navigasi atas */
+header {
+    background-color: var(--bg-kartu);
+    border-bottom: 1px solid var(--garis);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--teks-utama);
+    font-size: 0.95rem;
+}
+
+nav > a strong {
+    font-size: 1.15rem;
+    color: var(--aksen);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav ul a:hover {
+    color: var(--aksen);
+}
+
+/* Wadah utama */
+main {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Sembunyikan <hr> bawaan HTML karena sudah diganti jarak antar-section */
+main > hr,
+body > hr {
+    display: none;
+}
+
+/* Styling tiap section */
+section {
+    background-color: var(--bg-kartu);
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid var(--garis);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+}
+
+h2 {
+    font-size: 1.35rem;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--garis);
+}
+
+h3 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+p {
+    color: var(--teks-sekunder);
+    margin-bottom: 12px;
+}
+
+/* Bagian Hero / Beranda */
+#beranda {
+    text-align: center;
+}
+
+#beranda img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--aksen);
+    margin-bottom: 14px;
+}
+
+#beranda > a {
+    display: inline-block;
+    margin: 6px 6px 0;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    background-color: var(--aksen);
+    color: #ffffff;
+}
+
+#beranda > a:hover {
+    background-color: var(--aksen-hover);
+}
+
+#beranda > a[download] {
+    background-color: transparent;
+    color: var(--aksen);
+    border: 1px solid var(--aksen);
+}
+
+#beranda > a[download]:hover {
+    background-color: #eff6ff;
+}
+
+/* List keahlian & kontak */
+#keahlian ul,
+#kontak ul {
+    padding-left: 20px;
+    color: var(--teks-sekunder);
+}
+
+#keahlian li,
+#kontak li {
+    margin-bottom: 8px;
+}
+
+#kontak a {
+    color: var(--aksen);
+    text-decoration: none;
+}
+
+#kontak a:hover {
+    text-decoration: underline;
+}
+
+/* Kartu portofolio */
+#portofolio {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#portofolio h2 {
+    margin-bottom: 0;
+}
+
+article {
+    padding: 16px;
+    border: 1px solid var(--garis);
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+article a {
+    display: inline-block;
+    margin-top: 4px;
+    color: var(--aksen);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+/* Form kontak */
+form {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--garis);
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--teks-utama);
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--aksen);
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    background-color: var(--aksen);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--aksen-hover);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.88rem;
+    color: var(--teks-sekunder);
+}
+
+/* Penyesuaian layar kecil / HP */
+@media (max-width: 600px) {
+    section {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.45rem;
+    }
+}
